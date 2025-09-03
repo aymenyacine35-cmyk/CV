@@ -1,0 +1,17 @@
+portfolio/
+ ├─ package.json
+ ├─ next.config.js
+ ├─ postcss.config.js
+ ├─ tailwind.config.js
+ ├─ tsconfig.json
+ ├─ public/
+ │   ├─ favicon.ico
+ │   └─ cv.pdf   ← (your CV file, so "Download CV" button works)
+ └─ src/
+     ├─ app/
+     │   ├─ globals.css
+     │   ├─ layout.tsx
+     │   └─ page.tsx   ← your portfolio page
+     └─ components/
+         ├─ ui/        ← shadcn/ui components
+         └─ Section.tsx, Item.tsx, etc.
